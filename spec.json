@@ -29,6 +29,10 @@
     {
       "kicker": "Sweden",
       "head": "Kristersson begins second term at head of four-party minority government"
+    },
+    {
+      "kicker": "United States",
+      "head": "Bolton sentenced to six months for retaining classified information"
     }
   ],
   "stats": [
@@ -36,5 +40,5 @@
     { "number": "11,100", "label": "People displaced by the violence" },
     { "number": "-6,000", "label": "US jobs in November (90,000 gain forecast)" }
   ],
-  "source": "Sources: The Guardian / AFP, BBC News, DW, Al Jazeera, France 24, NPR. Read 5 December 2026."
+  "source": "Sources: The Guardian / AFP, BBC News, DW, Al Jazeera, France 24, NPR · reporting of 4 December 2026"
 }

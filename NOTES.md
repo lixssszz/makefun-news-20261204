@@ -48,8 +48,8 @@ Carney dropping Canada's 2030 target (said Thursday); The Gambia's election (Sat
 
 Papua leads on consequence × people affected × freshness: 64 deaths and more than 11,100 displaced, with both
 figures new on Friday. Sarov is second (five deaths, contained, but at a nuclear-weapons site). The jobs report
-and market fall are third: wide reach, no decision yet. Bolton is a single-country court story and stays off
-the page in favour of wider regional spread.
+and market fall are third: wide reach, no decision yet. Bolton is a single-country court story, so it runs
+last in the ALSO TODAY list (six-month sentence: BBC, Al Jazeera).
 
 ## Numbers on the image and where they come from
 
