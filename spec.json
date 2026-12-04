@@ -1,44 +1,95 @@
 {
   "date": "Friday 4 December 2026",
-  "label": "WORLD NEWS · THE DAY IN ONE PAGE",
+  "label": "WORLD NEWS · 40 STORIES · EVERY CONTINENT",
   "lead": "Indonesia counts 64 dead after two days of riots over Papua",
-  "dek": "Police said on Friday that 64 people were killed and 69 injured in violence on Tuesday and Wednesday. More than 11,100 people have been displaced, most of them in Wamena.",
-  "briefs": [
+  "dek": "Police said on Friday that 64 people were killed and 69 injured in riots on Tuesday and Wednesday. More than 11,100 people have been displaced, most of them in Wamena, where 39 people died.",
+  "lead_also": [
     {
-      "kicker": "Russia",
-      "head": "Blast kills five at Sarov nuclear weapons centre; radiation normal, officials say"
+      "kicker": "Russia · 08:49 UTC",
+      "head": "Blast kills five at Sarov nuclear weapons research centre"
     },
     {
-      "kicker": "US economy",
-      "head": "US sheds 6,000 jobs in November; Nasdaq falls 2.4% as Nvidia drops nearly 8%"
+      "kicker": "US economy · 14:14 UTC",
+      "head": "US loses 6,000 jobs in November; Nasdaq closes down 2.4%"
+    },
+    {
+      "kicker": "Strait of Hormuz · 17:09 UTC",
+      "head": "Iran says three tankers hit mines; US strikes Iranian sea drone"
     }
   ],
-  "also": [
+  "regions": [
     {
-      "kicker": "Ukraine war · Paris",
-      "head": "Forty nations agree to step up interceptions of Russia's shadow fleet"
+      "name": "Asia",
+      "items": [
+        { "head": "Kim Jong Un returns to North Korea by train after state visit to China", "time": "02:33" },
+        { "head": "Sara Duterte takes the stand for the first time at impeachment trial", "time": "04:02" },
+        { "head": "Hong Kong jury convicts three of murdering influencer Abby Choi", "time": "04:16" },
+        { "head": "Japanese court recognises a same-sex marriage made in France, a first", "time": "05:48" },
+        { "head": "India's SpiceJet halts scheduled flights for six days from 5 December", "time": "16:43" },
+        { "head": "Uzbek president's daughter Saida Mirziyoyeva elected ruling party leader", "time": "21:33" }
+      ]
     },
     {
-      "kicker": "Lebanon",
-      "head": "Hezbollah supporters clash with police in Beirut on 'day of rage'"
+      "name": "Europe",
+      "items": [
+        { "head": "Ireland: 21 more infants' remains found at Tuam home, 130 in total", "time": "13:37" },
+        { "head": "Sweden's Kristersson begins second term with four-party minority cabinet", "time": "14:43" },
+        { "head": "Hungary's Magyar says spy agency was used against critics under Orbán", "time": "15:44" },
+        { "head": "Forty nations in Paris agree to intercept more of Russia's shadow fleet", "time": "18:00" },
+        { "head": "UK and France call Russia's 'leaked call' fake after envoys are summoned", "time": "18:34" },
+        { "head": "WEF picks outgoing ECB chief Christine Lagarde as its next chair", "time": "20:03" }
+      ]
     },
     {
-      "kicker": "Cuba",
-      "head": "Plane drops leaflets calling for free elections over Havana"
+      "name": "Middle East",
+      "items": [
+        { "head": "Hezbollah supporters clash with police in Beirut for a fourth day", "time": "16:13" },
+        { "head": "Israel's Eisenkot rejects Netanyahu unity offer, vows cabinet next week", "time": "17:01" },
+        { "head": "Gaza: girl killed by Israeli fire near Deir al-Balah, medics say", "time": "18:11" },
+        { "head": "Israeli army says it killed six armed suspects in southern Syria", "time": "18:57" },
+        { "head": "Tehran hosts ECO summit; Pakistan's Sharif urges new Iran-US talks", "time": "20:05" },
+        { "head": "Saudi-led coalition downs Houthi missile fired towards Riyadh region", "time": "23:04" }
+      ]
     },
     {
-      "kicker": "Sweden",
-      "head": "Kristersson begins second term at head of four-party minority government"
+      "name": "Africa",
+      "items": [
+        { "head": "Botswana Star, a 1,098-carat diamond, goes on show before it is cut", "time": "14:55" },
+        { "head": "TikTok removes migrant-boat videos after Senegal police complaint", "time": "16:38" },
+        { "head": "UAE sent hundreds of military trucks to Sudan's RSF via Berbera: report", "time": "17:59" },
+        { "head": "Madagascar issues arrest warrants for ex-president Rajoelina over Iran jets", "time": "19:01" },
+        { "head": "Ramaphosa unveils UNESCO World Heritage plaque at Union Buildings", "time": "20:57" },
+        { "head": "Tunisia: at least 23 migrants die as boat sinks off the east coast", "time": "21:05" }
+      ]
     },
     {
-      "kicker": "United States",
-      "head": "Bolton sentenced to six months for retaining classified information"
+      "name": "Americas",
+      "items": [
+        { "head": "Plane drops leaflets urging free elections over Havana; Cuba protests", "time": "17:45" },
+        { "head": "John Bolton sentenced to six months for keeping classified material", "time": "18:35" },
+        { "head": "US Supreme Court declines to halt Fort Hood gunman's execution", "time": "19:26" },
+        { "head": "TSMC adds $100bn to Arizona chip investment as Trump attends launch", "time": "20:07" },
+        { "head": "Colombia arrests three over bombings of RCN and Caracol Radio offices", "time": "21:12" },
+        { "head": "Nvidia delays quarterly filing amid board probe of CEO; shares fall 8%", "time": "22:58" }
+      ]
+    },
+    {
+      "name": "Oceania",
+      "items": [
+        { "head": "Australian court rules Woolworths misled shoppers with fake discounts", "time": "00:22" },
+        { "head": "Whanganui imposes level-two water limits, first in almost two decades", "time": "03:13" },
+        { "head": "New South Wales pledges to end native forest logging by July 2030", "time": "04:11" },
+        { "head": "Cyclone Xavier re-forms north of Fiji, a rare event, forecasters say", "time": "04:28" },
+        { "head": "Australia heatwave: Morawa hits 44.9C, December records fall in NSW", "time": "07:00" },
+        { "head": "Bondi Beach lit by thousands of lights a year after the attack", "time": "10:52" }
+      ]
     }
   ],
   "stats": [
     { "number": "64", "label": "Killed in Papua riots, police say" },
     { "number": "11,100", "label": "People displaced by the violence" },
-    { "number": "-6,000", "label": "US jobs in November (90,000 gain forecast)" }
+    { "number": "-6,000", "label": "US jobs in November (+90,000 forecast)" },
+    { "number": "40", "label": "Nations at Paris shadow-fleet summit" }
   ],
-  "source": "Sources: The Guardian / AFP, BBC News, DW, Al Jazeera, France 24, NPR · reporting of 4 December 2026"
+  "source": "Sources: The Guardian, BBC, DW, Al Jazeera, France 24, NPR, CNA, The Hindu, RNZ, ABC, Africanews, Middle East Eye (incl. AFP, AP, Reuters wire copy) · times are publication times, UTC"
 }
