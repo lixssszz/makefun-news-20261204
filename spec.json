@@ -1,0 +1,40 @@
+{
+  "date": "Friday 4 December 2026",
+  "label": "WORLD NEWS · THE DAY IN ONE PAGE",
+  "lead": "Indonesia counts 64 dead after two days of riots over Papua",
+  "dek": "Police said on Friday that 64 people were killed and 69 injured in violence on Tuesday and Wednesday. More than 11,100 people have been displaced, most of them in Wamena.",
+  "briefs": [
+    {
+      "kicker": "Russia",
+      "head": "Blast kills five at Sarov nuclear weapons centre; radiation normal, officials say"
+    },
+    {
+      "kicker": "US economy",
+      "head": "US sheds 6,000 jobs in November; Nasdaq falls 2.4% as Nvidia drops nearly 8%"
+    }
+  ],
+  "also": [
+    {
+      "kicker": "Ukraine war · Paris",
+      "head": "Forty nations agree to step up interceptions of Russia's shadow fleet"
+    },
+    {
+      "kicker": "Lebanon",
+      "head": "Hezbollah supporters clash with police in Beirut on 'day of rage'"
+    },
+    {
+      "kicker": "Cuba",
+      "head": "Plane drops leaflets calling for free elections over Havana"
+    },
+    {
+      "kicker": "Sweden",
+      "head": "Kristersson begins second term at head of four-party minority government"
+    }
+  ],
+  "stats": [
+    { "number": "64", "label": "Killed in Papua riots, police say" },
+    { "number": "11,100", "label": "People displaced by the violence" },
+    { "number": "-6,000", "label": "US jobs in November (90,000 gain forecast)" }
+  ],
+  "source": "Sources: The Guardian / AFP, BBC News, DW, Al Jazeera, France 24, NPR. Read 5 December 2026."
+}
