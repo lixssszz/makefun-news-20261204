@@ -1,95 +1,287 @@
 {
-  "date": "Friday 4 December 2026",
-  "label": "WORLD NEWS · 40 STORIES · EVERY CONTINENT",
-  "lead": "Indonesia counts 64 dead after two days of riots over Papua",
-  "dek": "Police said on Friday that 64 people were killed and 69 injured in riots on Tuesday and Wednesday. More than 11,100 people have been displaced, most of them in Wamena, where 39 people died.",
-  "lead_also": [
-    {
-      "kicker": "Russia · 08:49 UTC",
-      "head": "Blast kills five at Sarov nuclear weapons research centre"
-    },
-    {
-      "kicker": "US economy · 14:14 UTC",
-      "head": "US loses 6,000 jobs in November; Nasdaq closes down 2.4%"
-    },
-    {
-      "kicker": "Strait of Hormuz · 17:09 UTC",
-      "head": "Iran says three tankers hit mines; US strikes Iranian sea drone"
-    }
-  ],
-  "regions": [
-    {
-      "name": "Asia",
-      "items": [
-        { "head": "Kim Jong Un returns to North Korea by train after state visit to China", "time": "02:33" },
-        { "head": "Sara Duterte takes the stand for the first time at impeachment trial", "time": "04:02" },
-        { "head": "Hong Kong jury convicts three of murdering influencer Abby Choi", "time": "04:16" },
-        { "head": "Japanese court recognises a same-sex marriage made in France, a first", "time": "05:48" },
-        { "head": "India's SpiceJet halts scheduled flights for six days from 5 December", "time": "16:43" },
-        { "head": "Uzbek president's daughter Saida Mirziyoyeva elected ruling party leader", "time": "21:33" }
-      ]
-    },
-    {
-      "name": "Europe",
-      "items": [
-        { "head": "Ireland: 21 more infants' remains found at Tuam home, 130 in total", "time": "13:37" },
-        { "head": "Sweden's Kristersson begins second term with four-party minority cabinet", "time": "14:43" },
-        { "head": "Hungary's Magyar says spy agency was used against critics under Orbán", "time": "15:44" },
-        { "head": "Forty nations in Paris agree to intercept more of Russia's shadow fleet", "time": "18:00" },
-        { "head": "UK and France call Russia's 'leaked call' fake after envoys are summoned", "time": "18:34" },
-        { "head": "WEF picks outgoing ECB chief Christine Lagarde as its next chair", "time": "20:03" }
-      ]
-    },
-    {
-      "name": "Middle East",
-      "items": [
-        { "head": "Hezbollah supporters clash with police in Beirut for a fourth day", "time": "16:13" },
-        { "head": "Israel's Eisenkot rejects Netanyahu unity offer, vows cabinet next week", "time": "17:01" },
-        { "head": "Gaza: girl killed by Israeli fire near Deir al-Balah, medics say", "time": "18:11" },
-        { "head": "Israeli army says it killed six armed suspects in southern Syria", "time": "18:57" },
-        { "head": "Tehran hosts ECO summit; Pakistan's Sharif urges new Iran-US talks", "time": "20:05" },
-        { "head": "Saudi-led coalition downs Houthi missile fired towards Riyadh region", "time": "23:04" }
-      ]
-    },
-    {
-      "name": "Africa",
-      "items": [
-        { "head": "Botswana Star, a 1,098-carat diamond, goes on show before it is cut", "time": "14:55" },
-        { "head": "TikTok removes migrant-boat videos after Senegal police complaint", "time": "16:38" },
-        { "head": "UAE sent hundreds of military trucks to Sudan's RSF via Berbera: report", "time": "17:59" },
-        { "head": "Madagascar issues arrest warrants for ex-president Rajoelina over Iran jets", "time": "19:01" },
-        { "head": "Ramaphosa unveils UNESCO World Heritage plaque at Union Buildings", "time": "20:57" },
-        { "head": "Tunisia: at least 23 migrants die as boat sinks off the east coast", "time": "21:05" }
-      ]
-    },
-    {
-      "name": "Americas",
-      "items": [
-        { "head": "Plane drops leaflets urging free elections over Havana; Cuba protests", "time": "17:45" },
-        { "head": "John Bolton sentenced to six months for keeping classified material", "time": "18:35" },
-        { "head": "US Supreme Court declines to halt Fort Hood gunman's execution", "time": "19:26" },
-        { "head": "TSMC adds $100bn to Arizona chip investment as Trump attends launch", "time": "20:07" },
-        { "head": "Colombia arrests three over bombings of RCN and Caracol Radio offices", "time": "21:12" },
-        { "head": "Nvidia delays quarterly filing amid board probe of CEO; shares fall 8%", "time": "22:58" }
-      ]
-    },
-    {
-      "name": "Oceania",
-      "items": [
-        { "head": "Australian court rules Woolworths misled shoppers with fake discounts", "time": "00:22" },
-        { "head": "Whanganui imposes level-two water limits, first in almost two decades", "time": "03:13" },
-        { "head": "New South Wales pledges to end native forest logging by July 2030", "time": "04:11" },
-        { "head": "Cyclone Xavier re-forms north of Fiji, a rare event, forecasters say", "time": "04:28" },
-        { "head": "Australia heatwave: Morawa hits 44.9C, December records fall in NSW", "time": "07:00" },
-        { "head": "Bondi Beach lit by thousands of lights a year after the attack", "time": "10:52" }
-      ]
-    }
-  ],
-  "stats": [
-    { "number": "64", "label": "Killed in Papua riots, police say" },
-    { "number": "11,100", "label": "People displaced by the violence" },
-    { "number": "-6,000", "label": "US jobs in November (+90,000 forecast)" },
-    { "number": "40", "label": "Nations at Paris shadow-fleet summit" }
-  ],
-  "source": "Sources: The Guardian, BBC, DW, Al Jazeera, France 24, NPR, CNA, The Hindu, RNZ, ABC, Africanews, Middle East Eye (incl. AFP, AP, Reuters wire copy) · times are publication times, UTC"
+ "date": "Friday 4 December 2026",
+ "count_line": "28 STORIES · 6 REGIONS · 12 OUTLETS READ",
+ "deck": "The day's news in 28 cards: what happened, why it matters elsewhere, who reported it and how firmly it stands.",
+ "numbers": [
+  {
+   "value": "64",
+   "label": "dead in Papua riots, Indonesian police say"
+  },
+  {
+   "value": "6%",
+   "label": "India's repo rate after a half-point rise"
+  },
+  {
+   "value": "−6,000",
+   "label": "US jobs in November; +90,000 was forecast"
+  },
+  {
+   "value": "$100bn",
+   "label": "added by TSMC to its Arizona chip plans"
+  },
+  {
+   "value": "23",
+   "label": "migrants dead in sinking off Tunisia"
+  },
+  {
+   "value": "44.9°C",
+   "label": "at Morawa in Australia's heatwave"
+  }
+ ],
+ "stories": [
+  {
+   "region": "Asia",
+   "lead": true,
+   "kicker": "Asia · Indonesia",
+   "head": "Indonesian police count 64 dead after two days of Papua riots",
+   "why": "More than 11,100 people are displaced",
+   "source": "Guardian · The Hindu (AFP)",
+   "badge": "OFFICIAL",
+   "glyph": "warning"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · India",
+   "head": "India's central bank raises its repo rate by half a point to 6%",
+   "why": "Inflation is above the bank's 6% ceiling",
+   "source": "The Hindu",
+   "badge": "OFFICIAL",
+   "glyph": "bank"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · Japan",
+   "head": "Japan court recognises French same-sex marriage in a first",
+   "why": "Only G7 state without same-sex marriage",
+   "source": "CNA · DW",
+   "badge": "OFFICIAL",
+   "glyph": "bank"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · Hong Kong",
+   "head": "Hong Kong jury convicts three of murdering influencer Abby Choi",
+   "why": "Ex-husband and in-laws face life in prison",
+   "source": "BBC · Guardian",
+   "badge": "OFFICIAL",
+   "glyph": "bank"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · India",
+   "head": "Starlink says it has cleared India's security rules for launch",
+   "why": "Musk's firm still awaits final approval",
+   "source": "BBC · The Hindu",
+   "badge": "CLAIM",
+   "glyph": "globe"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · Russia",
+   "head": "Blast kills five at Russia's Sarov nuclear weapons research centre",
+   "why": "Officials report normal radiation levels",
+   "source": "BBC · DW",
+   "badge": "CONFIRMED",
+   "glyph": "warning"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · UK / France",
+   "head": "UK and France brand Russia's 'leaked call' transcript fake",
+   "why": "Kremlin casts doubt on Europe's talks role",
+   "source": "BBC · Guardian",
+   "badge": "CONFIRMED",
+   "glyph": "flag"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · Switzerland",
+   "head": "WEF picks outgoing ECB chief Lagarde as its next chair",
+   "why": "She would start in March if the ECB agrees",
+   "source": "DW · Al Jazeera",
+   "badge": "CONFIRMED",
+   "glyph": "globe"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · Ireland",
+   "head": "Remains of 21 more infants found at Ireland's Tuam home",
+   "why": "130 children recovered at the home so far",
+   "source": "BBC",
+   "badge": "OFFICIAL",
+   "glyph": "dot"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · Hungary",
+   "head": "Hungary's PM Magyar says spies targeted critics under Orbán",
+   "why": "He says the agency must now be rebuilt",
+   "source": "Guardian",
+   "badge": "CLAIM",
+   "glyph": "flag"
+  },
+  {
+   "region": "Middle East",
+   "kicker": "Middle East · Iran",
+   "head": "Iran's Guards say three tankers hit mines in Hormuz strait",
+   "why": "Unverified; US says lanes are mine-free",
+   "source": "The Hindu (Reuters) · MEE",
+   "badge": "CLAIM",
+   "glyph": "ship"
+  },
+  {
+   "region": "Middle East",
+   "kicker": "Middle East · Lebanon",
+   "head": "Hezbollah supporters protest for a fourth day, clashing in Beirut",
+   "why": "A test of state curbs on Hezbollah arms",
+   "source": "DW · The Hindu (AFP)",
+   "badge": "CONFIRMED",
+   "glyph": "flag"
+  },
+  {
+   "region": "Middle East",
+   "kicker": "Middle East · Israel",
+   "head": "Eisenkot races to seal Israeli coalition ousting Netanyahu",
+   "why": "He faces a Sunday deadline to form it",
+   "source": "Guardian · CNA",
+   "badge": "CONFIRMED",
+   "glyph": "ballot"
+  },
+  {
+   "region": "Middle East",
+   "kicker": "Middle East · Syria",
+   "head": "Israeli army says it killed six armed suspects in south Syria",
+   "why": "Damascus vows to keep truce with Israel",
+   "source": "MEE · The Hindu (AFP)",
+   "badge": "CLAIM",
+   "glyph": "warning"
+  },
+  {
+   "region": "Middle East",
+   "kicker": "Middle East · Iran",
+   "head": "Pakistan's Sharif urges Iran-US talks at Tehran ECO summit",
+   "why": "Ten states met despite the US blockade",
+   "source": "Al Jazeera · MEE",
+   "badge": "CONFIRMED",
+   "glyph": "globe"
+  },
+  {
+   "region": "Africa",
+   "kicker": "Africa · Tunisia",
+   "head": "At least 23 migrants die as boat sinks off Tunisia's east coast",
+   "why": "Four children died on the route to Italy",
+   "source": "The Hindu · DW · Al Jazeera",
+   "badge": "CONFIRMED",
+   "glyph": "ship"
+  },
+  {
+   "region": "Africa",
+   "kicker": "Africa · Madagascar",
+   "head": "Madagascar seeks arrest of ex-leader Rajoelina over Iran jets",
+   "why": "Five jets allegedly evaded sanctions",
+   "source": "Africanews",
+   "badge": "OFFICIAL",
+   "glyph": "flag"
+  },
+  {
+   "region": "Africa",
+   "kicker": "Africa · Senegal",
+   "head": "TikTok pulls migrant-boat videos after Senegal police complaint",
+   "why": "Clips promoted crossings to the Canaries",
+   "source": "Africanews (Reuters)",
+   "badge": "UNVERIFIED",
+   "glyph": "globe"
+  },
+  {
+   "region": "Africa",
+   "kicker": "Africa · Sudan",
+   "head": "Report: UAE sent hundreds of military trucks to Sudan's RSF",
+   "why": "Bloomberg traces a route via Somaliland",
+   "source": "MEE (Bloomberg)",
+   "badge": "UNVERIFIED",
+   "glyph": "ship"
+  },
+  {
+   "region": "Americas",
+   "kicker": "Americas · US",
+   "head": "US economy sheds 6,000 jobs in November against forecast gain",
+   "why": "Economists had forecast a gain of 90,000",
+   "source": "BBC · Guardian",
+   "badge": "OFFICIAL",
+   "glyph": "chart"
+  },
+  {
+   "region": "Americas",
+   "kicker": "Americas · US",
+   "head": "Nvidia shares fall 8% as it delays filing amid probe of its CEO",
+   "why": "Nasdaq closed down 2.4% on AI doubts",
+   "source": "Guardian (Reuters) · BBC",
+   "badge": "CONFIRMED",
+   "glyph": "chart"
+  },
+  {
+   "region": "Americas",
+   "kicker": "Americas · US",
+   "head": "John Bolton sentenced to six months over classified material",
+   "why": "The Trump critic pleaded guilty in June",
+   "source": "BBC · NPR",
+   "badge": "OFFICIAL",
+   "glyph": "bank"
+  },
+  {
+   "region": "Americas",
+   "kicker": "Americas · US",
+   "head": "TSMC adds $100bn to its Arizona chip plans as Trump attends",
+   "why": "Comes on top of a planned $265bn",
+   "source": "CNA · Al Jazeera",
+   "badge": "CONFIRMED",
+   "glyph": "chart"
+  },
+  {
+   "region": "Americas",
+   "kicker": "Americas · Cuba",
+   "head": "Leaflets urging free elections dropped from plane over Havana",
+   "why": "Cuba's president calls it a provocation",
+   "source": "NPR · BBC",
+   "badge": "CONFIRMED",
+   "glyph": "flag"
+  },
+  {
+   "region": "Oceania",
+   "kicker": "Oceania · Australia",
+   "head": "Woolworths faked discounts in Australia, federal court rules",
+   "why": "Rival Coles lost a near-identical case",
+   "source": "BBC · Guardian",
+   "badge": "OFFICIAL",
+   "glyph": "bank"
+  },
+  {
+   "region": "Oceania",
+   "kicker": "Oceania · Australia",
+   "head": "Australian heatwave breaks December records, hits 44.9C",
+   "why": "Strongest El Niño on record is forecast",
+   "source": "Guardian · ABC",
+   "badge": "CONFIRMED",
+   "glyph": "thermo"
+  },
+  {
+   "region": "Oceania",
+   "kicker": "Oceania · Fiji",
+   "head": "Cyclone Xavier re-forms north of Fiji, a rare event: Met Service",
+   "why": "It may reach category 2, forecasters say",
+   "source": "RNZ",
+   "badge": "OFFICIAL",
+   "glyph": "warning"
+  },
+  {
+   "region": "Oceania",
+   "kicker": "Oceania · Australia",
+   "head": "Thousands of lights mark a year since the Bondi Beach attack",
+   "why": "Australia's worst shooting in decades",
+   "source": "CNA · Africanews",
+   "badge": "CONFIRMED",
+   "glyph": "dot"
+  }
+ ],
+ "footer": "CONFIRMED: two outlets · OFFICIAL: government, court or central bank · CLAIM: asserted, not verified · UNVERIFIED: one outlet · sources and UTC times in NOTES.md"
 }
