@@ -1,0 +1,135 @@
+{
+ "date": "Friday 4 December 2026",
+ "count_line": "28 STORIES · 6 REGIONS · 12 OUTLETS READ",
+ "deck": "12 stories by region, each with its sources and how firmly it stands · reporting of 4 December 2026",
+ "numbers": [
+  {
+   "value": "64",
+   "label": "dead in Papua riots, Indonesia"
+  },
+  {
+   "value": "6%",
+   "label": "India repo rate after a half-point hike"
+  },
+  {
+   "value": "−6,000",
+   "label": "US jobs in November; +90,000 forecast"
+  },
+  {
+   "value": "23",
+   "label": "migrants dead in a sinking off Tunisia"
+  }
+ ],
+ "stories": [
+  {
+   "region": "Asia",
+   "lead": true,
+   "kicker": "Asia · Indonesia",
+   "head": "Indonesian police count 64 dead after two days of Papua riots",
+   "why": "More than 11,100 people are displaced",
+   "source": "Guardian · The Hindu (AFP)",
+   "badge": "OFFICIAL",
+   "glyph": "warning"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · India",
+   "head": "India's central bank raises its repo rate by half a point to 6%",
+   "why": "Inflation is above the bank's 6% ceiling",
+   "source": "The Hindu",
+   "badge": "OFFICIAL",
+   "glyph": "bank"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · Japan",
+   "head": "Japan court recognises French same-sex marriage in a first",
+   "why": "Only G7 state without same-sex marriage",
+   "source": "CNA · DW",
+   "badge": "OFFICIAL",
+   "glyph": "gavel"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · Hong Kong",
+   "head": "Hong Kong jury convicts three of murdering influencer Abby Choi",
+   "why": "Ex-husband and in-laws face life in prison",
+   "source": "BBC · Guardian",
+   "badge": "OFFICIAL",
+   "glyph": "gavel"
+  },
+  {
+   "region": "Asia",
+   "kicker": "Asia · India",
+   "head": "Starlink says it has cleared India's security rules for launch",
+   "why": "Musk's firm still awaits final approval",
+   "source": "BBC · The Hindu",
+   "badge": "CLAIM",
+   "glyph": "satellite"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · Russia",
+   "head": "Blast kills five at Russia's Sarov nuclear weapons research centre",
+   "why": "Officials report normal radiation levels",
+   "source": "BBC · DW",
+   "badge": "CONFIRMED",
+   "glyph": "flame"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · UK / France",
+   "head": "UK and France brand Russia's 'leaked call' transcript fake",
+   "why": "Kremlin casts doubt on Europe's talks role",
+   "source": "BBC · Guardian",
+   "badge": "CONFIRMED",
+   "glyph": "phone"
+  },
+  {
+   "region": "Europe",
+   "kicker": "Europe · Switzerland",
+   "head": "WEF picks outgoing ECB chief Lagarde as its next chair",
+   "why": "She would start in March if the ECB agrees",
+   "source": "DW · Al Jazeera",
+   "badge": "CONFIRMED",
+   "glyph": "ballot"
+  },
+  {
+   "region": "Middle East",
+   "kicker": "Middle East · Iran",
+   "head": "Iran's Guards say three tankers hit mines in Hormuz strait",
+   "why": "Unverified; US says lanes are mine-free",
+   "source": "The Hindu (Reuters) · MEE",
+   "badge": "CLAIM",
+   "glyph": "ship"
+  },
+  {
+   "region": "Africa",
+   "kicker": "Africa · Tunisia",
+   "head": "At least 23 migrants die as boat sinks off Tunisia's east coast",
+   "why": "Four children died on the route to Italy",
+   "source": "The Hindu · DW · Al Jazeera",
+   "badge": "CONFIRMED",
+   "glyph": "ship"
+  },
+  {
+   "region": "Americas",
+   "kicker": "Americas · US",
+   "head": "US economy sheds 6,000 jobs in November against forecast gain",
+   "why": "Economists had forecast a gain of 90,000",
+   "source": "BBC · Guardian",
+   "badge": "OFFICIAL",
+   "glyph": "chart"
+  },
+  {
+   "region": "Oceania",
+   "kicker": "Oceania · Australia",
+   "head": "Woolworths faked discounts in Australia, federal court rules",
+   "why": "Rival Coles lost a near-identical case",
+   "source": "BBC · Guardian",
+   "badge": "OFFICIAL",
+   "glyph": "gavel"
+  }
+ ],
+ "footer": "CONFIRMED: two outlets · OFFICIAL: government, court or central bank · CLAIM: asserted, not verified · UNVERIFIED: one outlet · sources and UTC times in NOTES.md"
+}
